@@ -5,7 +5,7 @@ base=Path(__file__).resolve().parents[1]
 parser=argparse.ArgumentParser(description=__doc__)
 parser.add_argument('--package',type=Path,default=base/'build/package/UN4')
 src=parser.parse_args().package.resolve()
-out=base/'dist/UN4-Windows-Beta5.zip'
+out=base/'dist/UN4-Windows-Beta5.1.zip'
 out.parent.mkdir(exist_ok=True)
 manifest=json.loads((src/'runtime/VERSION.json').read_bytes())
 files=[src/'Colecao.exe',src/'runtime/VERSION.json']
@@ -19,7 +19,8 @@ assert not [p for p in files if p.suffix.lower() in {'.iso','.state','.afs','.ps
 tmp=out.with_suffix('.tmp')
 with zipfile.ZipFile(tmp,'w',zipfile.ZIP_DEFLATED,compresslevel=5) as z:
     z.writestr('UN4/LEIA-ME.txt',(base/'LEIA-ME.txt').read_text().replace('\n','\r\n').encode('utf-8-sig'))
-    z.writestr('UN4/NOTAS-BETA5.txt',(base/'NOTAS-BETA5.txt').read_text().replace('\n','\r\n').encode('utf-8-sig'))
+    z.writestr('UN4/NOTAS-BETA5.1.txt',(base/'NOTAS-BETA5.1.txt').read_text().replace('\n','\r\n').encode('utf-8-sig'))
+    z.writestr('UN4/INSTALAR-DEMO-V8.txt',(base/'INSTALAR-DEMO-V8.txt').read_text().replace('\n','\r\n').encode('utf-8-sig'))
     z.writestr('UN4/Mods/un4/LEIA-ME.txt','Coloque cada mod na sua pasta, por exemplo Demo_V8\\mod.json.\r\n')
     for f in files:z.write(f,'UN4/'+f.relative_to(src).as_posix())
 with zipfile.ZipFile(tmp) as z:

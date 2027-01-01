@@ -1,0 +1,36 @@
+ULTIMATE NINJA 4
+Coleção Windows • Beta 5.1 • 01/01/2027
+
+O que entra nesta atualização
+
+• A interface proporcional em 16:9 inclui os ajustes para o Free Battle,
+  as caixas de pausa e confirmação, os tutoriais, a tela VS e os comandos
+  dos Ultimate Jutsus. Command, Spin e Mash foram conferidos pelo Wine
+  com a Demo V8 ativa.
+• O motor reaproveita o intervalo de páginas de cada textura e reduz o
+  trabalho de identificação de texturas do HUD. A revisão inclui a
+  validação do mapa virtual da Demo V8 durante o boot e em combate.
+• A versão de desenvolvimento inclui o ajuste de desenho do HUD nas
+  transições de diálogo. A cena exata da caverna informada no teste
+  anterior ainda precisa ser conferida no jogo.
+
+Nota de desempenho
+
+O motor usa a cadência PAL durante a animação do Ultimate e volta a
+60 Hz no combate, quando selecionado o modo 60 FPS reais. A volta
+ainda pode oscilar em 3× e 4×. Os ajustes experimentais de alívio e
+preferência de apresentação ficaram fora desta compilação. Para um
+primeiro teste na GPU dedicada, use 2×. Se pesar, compare em 1×.
+
+Como atualizar
+
+1. Feche a versão anterior e extraia o ZIP inteiro em uma pasta nova.
+2. Abra Colecao.exe e selecione a mesma ISO europeia limpa SLES_554.81.
+   Aguarde o preparo da versão. Preserve %LOCALAPPDATA%\ColecaoUN4
+   para manter seus cartões e preferências.
+3. Para ativar a dublagem, vá a Dublagem e mods e selecione a pasta que
+   contém mod.json da Demo V8. Confirme que o mod aparece como ativo.
+   O mod é instalado à parte. Consulte INSTALAR-DEMO-V8.txt.
+
+O pacote contém o launcher e as ferramentas para o preparo local.
+A ISO europeia e o arquivo do mod são fornecidos separadamente.

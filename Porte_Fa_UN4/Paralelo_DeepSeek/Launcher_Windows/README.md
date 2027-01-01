@@ -1,6 +1,6 @@
-# Coleção UN4 para Windows • Beta 5
+# Coleção UN4 para Windows • Beta 5.1
 
-Distribuição portátil em `dist/UN4-Windows-Beta5.zip`. Para o jogador,
+Distribuição portátil em `dist/UN4-Windows-Beta5.1.zip`. Para o jogador,
 consulte [LEIA-ME.txt](LEIA-ME.txt). A instalação do jogo ocorre no primeiro
 preparo em `%LOCALAPPDATA%\ColecaoUN4`. O ZIP não contém executável gerado do
 jogo, arquivo de estado, ISO, extração, cartão ou mod completo.
@@ -43,7 +43,7 @@ python3 -B scripts/stage.py
 scripts/freeze.sh
 python3 -B -m unittest discover -s tests
 python3 -B scripts/pack.py
-(cd dist && sha256sum -c UN4-Windows-Beta5.sha256)
+(cd dist && sha256sum -c UN4-Windows-Beta5.1.sha256)
 ```
 
 O arquivo beta/LEIA-ME do kit preliminar do DeepSeek foi superado.
@@ -57,7 +57,7 @@ PYTHONUTF8=1 scripts/wine.sh C:/Python312/python.exe -B tests/ui_check.py
 scripts/test_wine.sh beta pal mods compare special
 ```
 
-O comando --testar-pacote usa o subperfil da versão (Verificacao-5 na Beta 5)
+O comando --testar-pacote usa o subperfil da versão (Verificacao-5.1 na Beta 5.1)
 e grava resultado.txt.
 O teste de desenvolvimento beta usa estados do Linux somente como entrada,
 com o prefixo de teste. Não distribua a árvore build nem o prefixo.

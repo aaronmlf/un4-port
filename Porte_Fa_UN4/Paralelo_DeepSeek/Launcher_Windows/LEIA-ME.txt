@@ -1,16 +1,16 @@
 ULTIMATE NINJA 4   /   MENUS EM 16:9 E TESTE DE FREE BATTLE
-Coleção para Windows 10 e 11 de 64 bits • Beta 5 • 31/12/2026
+Coleção para Windows 10 e 11 de 64 bits • Beta 5.1 • 01/01/2027
 
 ATUALIZAÇÃO DA COLEÇÃO
 
-Feche a versão anterior e extraia a Beta 5 em uma pasta nova. Selecione
+Feche a versão anterior e extraia a Beta 5.1 em uma pasta nova. Selecione
 de novo a mesma ISO europeia íntegra e aguarde o preparo do motor novo.
 Os cartões e ajustes dos perfis Original e Beta ficam em
 %LOCALAPPDATA%\ColecaoUN4. Mantenha essa pasta para continuar seu progresso.
 Para usar a Demo V8, adicione novamente a pasta do mod.json em
 “Dublagem e mods” → “Adicionar…” se ela não aparecer na lista.
 
-A Beta 5 usa até dois processos de compilação e pode repetir uma parte
+A Beta 5.1 usa até dois processos de compilação e pode repetir uma parte
 individualmente se o compilador falhar. O primeiro preparo pode demorar
 mais em alguns PCs. Deixe a janela aberta até “Tudo pronto para jogar”.
 

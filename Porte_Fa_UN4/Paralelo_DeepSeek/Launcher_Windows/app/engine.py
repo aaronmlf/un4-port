@@ -18,7 +18,7 @@ KIT=HOME/'runtime'
 DATA=Path(os.environ.get('LOCALAPPDATA',Path.home()))/'ColecaoUN4'
 PATCH=('unit_004E','m_006D7180_BATTLE_unit_0029','unit_0081','m_006D7180_BATTLE_unit_0004','unit_008A','unit_0095','m_006D7180_BATTLE_unit_002B','unit_004D','unit_004F','unit_0045','unit_0046','unit_0047','m_006D7180_BATTLE_unit_000D')
 HIDE=getattr(subprocess,'CREATE_NO_WINDOW',0)
-RELEASE='Beta 5'
+RELEASE='Beta 5.1'
 BUILD_WORKERS=2
 
 class BuildError(RuntimeError):
