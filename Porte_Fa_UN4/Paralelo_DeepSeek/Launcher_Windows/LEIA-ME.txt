@@ -1,0 +1,140 @@
+ULTIMATE NINJA 4   /   MENUS EM 16:9 E TESTE DE FREE BATTLE
+Coleção para Windows 10 e 11 de 64 bits • Beta 5 • 31/12/2026
+
+ATUALIZAÇÃO DA COLEÇÃO
+
+Feche a versão anterior e extraia a Beta 5 em uma pasta nova. Selecione
+de novo a mesma ISO europeia íntegra e aguarde o preparo do motor novo.
+Os cartões e ajustes dos perfis Original e Beta ficam em
+%LOCALAPPDATA%\ColecaoUN4. Mantenha essa pasta para continuar seu progresso.
+Para usar a Demo V8, adicione novamente a pasta do mod.json em
+“Dublagem e mods” → “Adicionar…” se ela não aparecer na lista.
+
+A Beta 5 usa até dois processos de compilação e pode repetir uma parte
+individualmente se o compilador falhar. O primeiro preparo pode demorar
+mais em alguns PCs. Deixe a janela aberta até “Tudo pronto para jogar”.
+
+COMO COMEÇAR
+
+1. Clique com o botão direito no ZIP e escolha “Extrair tudo”. Abra a
+   pasta UN4 extraída e dê dois cliques em Colecao.exe. Mantenha as pastas
+   runtime e _internal ao lado dele. Não abra os executáveis dentro delas.
+2. Clique em “Selecionar ISO” e escolha sua cópia original do Ultimate
+   Ninja 4 europeu, em inglês/francês, SLES_554.81. As imagens americana,
+   dublada, modificada e do Ultimate Ninja 5 não servem para este teste.
+3. Aguarde o preparo. A primeira vez demora alguns minutos. Mantenha
+   pelo menos 2 GB livres além do disco do jogo. O programa confere a ISO
+   e prepara o jogo localmente, sem alterar a imagem. Não precisa instalar
+   Python ou um compilador. Selecione a ISO novamente caso mude de pasta.
+4. Na aba “Imagem”, use “Otimizar para teste a 60 FPS”. Isso seleciona
+   60 FPS reais, 1×, tela cheia, 4:3, perfil Leve, contador ligado e VSync
+   desligado. A pasta HD é desmarcada. Desative os mods para o teste.
+5. Volte a “Jogo”, selecione “Original PAL” para a primeira luta e clique
+   em “Jogar”. Depois de fechar o jogo, selecione “60 FPS reais • Beta”
+   para a segunda luta. O perfil Leve vira “Usar ajustes do F1” depois
+   da partida, mantendo os filtros escolhidos.
+
+ROTEIRO DE TESTE PARA O GABS
+
+• Compare o Free Battle nas mesmas condições. Experimente Naruto contra
+  Sakura na mesma arena. Teste combos, pulos, substituição, dano, IA,
+  relógio e o Rasengan. Veja se o som acompanha o golpe. Confira o fim
+  da luta, a música de vitória e uma revanche.
+• Use F11 para alternar janela e tela cheia na mesma luta. Anote se o
+  contador cai com o mesmo golpe em uma das duas. Evite Tab, F5 e F8
+  na comparação. Confira se o ritmo normal volta após o Ultimate Jutsu.
+• “60 REAL” indica o alvo de 60 sem interpolação em combates reconhecidos.
+  “BETA / PAL” indica ritmo original. É previsto em menus, campanha e
+  cenas de especiais. Um combate não reconhecido também pode ficar em PAL.
+  A IA e o tempo de alguns comandos ainda podem variar.
+• “render” estima quantos quadros tiveram trabalho de desenho por segundo.
+  Não detecta se duas imagens são idênticas. “Hz” mostra ritmo medido e
+  alvo da lógica. “tela” conta apresentações, incluindo as interpoladas.
+  Em PAL, pode haver 25 desenhos e 50 atualizações por segundo. O modo
+  “60 FPS interpolados” mantém a lógica PAL e cria imagens intermediárias.
+• Ao terminar as duas sessões, exporte o diagnóstico antes de abrir o
+  jogo de novo. Ele guarda os dados das duas últimas execuções.
+
+IMAGEM E DESEMPENHO
+
+• No padrão 4:3, as barras laterais preservam a proporção. Para preencher
+  uma tela larga, ative “16:9 experimental” e “Ajustar interface em 16:9”.
+  O título, o seletor de modos, personagens, arenas e a página principal
+  de opções têm ajustes de composição. Vídeos PSS e telas de menu não
+  identificadas mantêm 4:3. Para suavizar contornos, use “Leve + suavização”.
+  O botão de otimização desmarca 16:9. Ative a opção após usar o botão.
+• Para mais definição, experimente 2× e “Nítido” após medir o desempenho.
+  A resolução vai até 5×. Reduza se o FPS cair. O F1 abre os ajustes
+  durante a partida. Alterações da resolução podem exigir reiniciar.
+  VSync pode ajudar se a imagem parecer dividida em movimento.
+• Texturas HD são opcionais. Escolha uma pasta com PNG ou DDS compatíveis
+  com os identificadores do UN4, no formato textura[-paleta][-rLxA]-bits.
+  Não há pacote de arte HD incluído. “Remover” só desativa a pasta.
+• Sem pacote HD e sem ajuste da interface 16:9, o motor evita identificar
+  texturas a cada quadro. Se algum efeito sumir, repita a luta com
+  “Compatibilidade gráfica da Beta 1” e avise se isso fez diferença.
+• No Free Battle em 60 FPS reais, GPUs integradas ou escalas 3× ou mais
+  reaproveitam texturas indexadas durante a luta. Se notar alguma
+  diferença visual, compare com “Compatibilidade gráfica da Beta 1”
+  ligada e desligada e envie o diagnóstico.
+
+ÁUDIO
+
+• Abra F1 → Áudio para ajustar Vozes, Músicas e Efeitos sonoros de 0 a 100%.
+  O mixer é experimental. Ele atua nos sons identificados, como a narração
+  do seletor, a música de arena e o grito e o impacto do Rasengan comum.
+  Para cenas com áudio já misturado use o Volume geral. “Restaurar volumes
+  individuais” devolve os três controles a 100%.
+
+CONTROLES E SALVAMENTOS
+
+• Use um controle conectado antes de abrir o jogo ou o teclado.
+  Enter = Start     Z = cruz     X = círculo     S = triângulo
+  A = quadrado      Setas = direcional     I/J/K/L = analógico esquerdo
+  Q e W = L1 e R1   1 e 2 = L2 e R2       F1 = opções e controles
+  Durante a comparação, evite o avanço rápido (Tab) e estados F5/F8.
+• Original e interpolado compartilham um cartão. A beta tem cartão próprio.
+  Para levar um progresso ao modo de 60 FPS reais, salve pelo menu
+  do jogo no Original. Feche a partida, abra “Salvamentos” e clique em
+  “Copiar cartão original para a beta”. A cópia substitui todo o cartão
+  da beta, com backup em Beta\backup. Depois carregue pelo menu do jogo.
+  Os estados rápidos ficam separados e não são transferidos. Não é preciso
+  mexer nos saves do PCSX2. A campanha continua em validação.
+
+O QUE ENVIAR DE VOLTA
+
+Após as duas lutas feche o jogo, abra “Testes e diagnóstico” e escolha
+“Exportar diagnóstico”. Envie esse pequeno ZIP e descreva a diferença.
+Ele resume as duas últimas sessões. Não é necessário enviar a ISO ou saves.
+
+Personagens e cenário ________________________________________________
+Modo e resolução ____________________________________________________
+Golpe ou momento da luta ____________________________________________
+O que aconteceu _____________________________________________________
+Como repetir ________________________________________________________
+
+MODS OPCIONAIS
+
+Este pacote não contém ISO, dublagem ou saves. Para testar um mod compatível
+com UN4 PAL, use “Dublagem e mods” → “Adicionar…” e escolha a pasta que
+contém mod.json. Também é possível copiar a pasta completa do mod para
+Mods\un4 e clicar em “Atualizar”. A última pasta ativa tem prioridade por
+arquivo. Para a Demo V8, escolha textos e vozes em inglês dentro do jogo.
+Desative cópias antigas. Use “Verificar mod” para conferir a nova pasta.
+Desative o mod e reinicie a partida para voltar aos dados originais.
+
+SE ALGO DER ERRADO
+
+• Se o WinRAR acusar erro de soma de verificação ao extrair a ISO,
+  substitua o arquivo corrompido por uma cópia íntegra do seu disco.
+  Use a ISO extraída apenas quando a extração terminar sem erros.
+• Se a ISO for recusada, confirme a edição. O SHA-256 aceito é
+  1d827a2796dd4c9a9ee1c1d79fef83a46171158daf27aad53f997d2a52ac20f3
+• Se o preparo falhar, vá a “Testes e diagnóstico” → “Exportar diagnóstico”.
+  O ZIP inclui preparo.log com a etapa e o nome da parte que falhou.
+• Se o jogo fechar, teste Original PAL a 1× sem mods e confira se o
+  driver de vídeo está atualizado. Envie o diagnóstico e o texto do erro.
+• Os dados e backups ficam em %LOCALAPPDATA%\ColecaoUN4. Para atualizar,
+  extraia a nova versão em outra pasta. Guarde seus mods separadamente.
+• Aplicativo experimental de fãs, sem assinatura digital. O pacote foi
+  testado por meio do Wine no Linux. Falta validação em Windows nativo.

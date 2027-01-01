@@ -1,0 +1,27 @@
+DEMO V8 PT-BR  •  ULTIMATE NINJA 4 EUROPA  •  COLEÇÃO WINDOWS
+
+1. Baixe o ZIP inteiro e use “Extrair tudo” em uma pasta nova, por exemplo
+   C:\UN4Mods. Deixe espaço para mais 1,7 GB além do download.
+   Abra a pasta Demo_V8 extraída. Ela deve conter mod.json e a subpasta
+   c33b5588481a40f29cb028c973fd867c. Mantenha esses nomes e as subpastas.
+
+2. Extraia o ZIP do programa separadamente. Abra UN4\Colecao.exe e prepare
+   a ISO europeia original íntegra (SLES_554.81). O mod é separado da ISO.
+
+3. Entre em “Dublagem e mods”. Desative a cópia antiga de Demo_V8, mesmo
+   que tenha o mesmo nome. Clique em “Adicionar…” e selecione a nova pasta
+   Demo_V8 que contém mod.json. Deixe só essa cópia ativa e marque os três
+   grupos de recursos. Se já estiver listada, basta ativá-la.
+
+4. Na aba Jogo, comece em Original PAL. Escolha inglês no jogo e nas vozes.
+   A dublagem e a tradução são parciais. Comece pelo Master Mode e compare
+   as falas com o mod ligado e desligado. Para trocar a seleção, feche o jogo.
+
+SE O JOGO ABRIR SÓ SEM MOD
+• Se surgir um erro do extrator, confira o download e extraia de novo.
+• O arquivo DATA\PLVOICE.AFS fica dentro da pasta de código acima e tem
+  exatamente 14.446.592 bytes. Baixe o ZIP inteiro se faltarem arquivos.
+  Não misture partes de versões diferentes. Verifique se o Drive terminou
+  de baixar o conteúdo e se você desativou a pasta antiga no programa.
+• Para isolar um problema, desmarque todos os grupos e teste um por vez.
+  Não apague os cartões, a pasta ColecaoUN4 nem a ISO original.

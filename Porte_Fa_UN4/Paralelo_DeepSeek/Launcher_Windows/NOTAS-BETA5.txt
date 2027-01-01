@@ -1,0 +1,63 @@
+ULTIMATE NINJA 4  •  COLEÇÃO WINDOWS  •  BETA 5
+31/12/2026
+
+O QUE MUDOU DESDE A BETA 4
+
+• Interface em 16:9:
+  - Minijogo de comandos dos Ultimate Jutsus: pergaminho, máscara,
+    botões, números e medidor agora seguem a mesma regra e ficam
+    juntos. Conferido com Naruto, Sakura e Kankuro em 16:9; a mesma
+    cena em 4:3 não mudou de pixels.
+  - Correções dos problemas relatados nos vídeos da Beta 4: botões
+    sobre o texto nos tutoriais, tela VS pré-luta, caixa de pausa,
+    confirmação e retorno ao menu (inclusive pelo Hero Mode), texto
+    "1P VS 2P" da seleção, ajustes de batalha e seleção de jutsus.
+  - Ponta da barra de vida depois do aumento de vida na vitória:
+    alinhamento simulado em teste de coordenadas. A confirmação com
+    uma vitória real fica para o teste.
+• Desempenho no Free Battle (60 FPS reais):
+  - Reaproveitamento seletivo das texturas indexadas de até 512×512
+    durante a luta (GPU integrada ou escala 3× ou maior), com descarte
+    ao mudar a paleta. Os comandos gráficos por atualização caíram de
+    cerca de 170 para 87 durante o Rasengan.
+  - O diagnóstico passou a usar o período de timestamp informado pela
+    GPU (10 ns por unidade nas duas placas testadas).
+  - Resultados locais durante o Rasengan: escala 3× de 52,5 para perto
+    de 60 Hz; 4× de 35,7 para 42,1 Hz. No Ultimate do Naruto, o retorno
+    ficou em 59,75 Hz a 2× e 47,17 Hz a 4×. Ainda há picos na entrada e
+    na saída dos especiais em escalas altas.
+
+COMO ATUALIZAR
+
+Feche a versão antiga. Extraia a Beta 5 em outra pasta. Abra Colecao.exe
+e selecione novamente a ISO europeia original. Não exclua
+%LOCALAPPDATA%\ColecaoUN4. Os cartões dos perfis ficam nessa pasta.
+Aguarde o preparo e carregue um save pelo menu do jogo.
+
+A Demo V8 está em outro ZIP. Siga INSTALAR-DEMO-V8.txt dentro dele.
+Desative qualquer cópia anterior antes de ativar a nova. Mantenha inglês
+para textos e vozes no jogo.
+
+TESTE PARA O GABS
+
+1. Repita o que foi visto na Beta 4: tutorial, pausa, confirmação, tela
+   VS, seleção de jogadores e retorno ao menu em 16:9. Use também um
+   diálogo da campanha e confira a faixa sobre o retrato.
+2. Use o Ultimate Jutsu de Naruto, Sakura e Kankuro e confira os comandos
+   e o medidor do minijogo em 16:9.
+3. No Free Battle em 60 FPS reais, comece em 1× com “Leve + suavização”.
+   Se estiver fluido, teste 2× e 3×. Compare o Rasengan com a Beta 4 e
+   anote os valores do contador e a escala.
+4. Confira a barra de vida depois de uma vitória real e o retorno do
+   ritmo normal após o Ultimate Jutsu.
+5. Se houver erro, envie uma foto do aviso, a tela em que ocorreu e o
+   ZIP de Testes e diagnóstico. Não é necessário enviar a ISO.
+
+PENDÊNCIAS CONHECIDAS
+
+Outros tipos de minijogo dos Ultimate Jutsus (além do modo de
+comandos), a faixa preta sobre o retrato nas transições da campanha e o
+aumento de vida após uma vitória real ainda precisam de confirmação.
+Faltam testes em Windows nativo e com a Demo V8 ativa. O mixer de áudio
+continua com cobertura parcial. Esta versão não inclui texturas HD
+novas. Ainda pode haver serrilhado, principalmente nos retratos menores.
